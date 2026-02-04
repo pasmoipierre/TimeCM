@@ -230,7 +230,7 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @thesis{pham2026timecm,
-    title={TimeCM: TimeCM: A Multimodal LLM for Time Series Forecasting via Synergistic Cross-Modal Reasoning},
+    title={TimeCM: A Multimodal LLM for Time Series Forecasting via Synergistic Cross-Modal Reasoning},
     author={Pham, Nguyen Tien Dat},
     year={2026},
     school={International University - VNUHCM},
