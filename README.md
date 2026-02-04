@@ -242,9 +242,12 @@ If you use this code in your research, please cite:
 
 ## Contact & Acknowledgements
 
-This project was developed as part of a **Bachelor's Thesis** at the **International University - Vietnam National University, Ho Chi Minh City (VNUHCM)**.
-
+**Author:** Pham Nguyen Tien Dat (International University - VNUHCM)  
 **Supervisor:** Dr. Ho Long Van
+
+This project utilizes the **Time-MMD** dataset. If you use this data or code, please cite the original benchmark:
+
+> **Time-MMD:** Haoxin Liu et al., *"Time-MMD: A Multimodal Dataset for Time Series Forecasting"* (2024). [GitHub](https://github.com/AdityaLab/MM-TSFlib)
 
 For questions or collaboration inquiries, please contact the author.
 
